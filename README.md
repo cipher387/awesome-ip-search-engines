@@ -147,6 +147,7 @@
 | [Shodan](https://www.shodan.io/)  | https://github.com/achillean | https://twitter.com/shodanhq |
 | [Modat Magnify](https://magnify.modat.io/)  |  | https://x.com/modat_magnify |
 | [Whatoblock](https://whatoblock.com/) | https://github.com/Whatoblock-com | https://x.com/whatoblock |
+| [NetAPI](https://netapi.com/lookup-ip/) | https://github.com/coderockers | |
 
 
 # Learning Materials
